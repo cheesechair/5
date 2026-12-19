@@ -1,0 +1,104 @@
+body {
+    margin:0;
+    background-color:#ff66ff;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    height:100vh;
+    width:100v;
+    overflow:hidden;
+}
+
+.desk {
+    position: relative;
+    width:700px;
+    height:400px;
+    border: 5px groove #ff00ff;
+    background-image: url(woodgrain.png);
+    z-index:1;
+    border-radius: 20px;
+}
+
+.stage {
+    position:relative;
+    width:710px;
+    height: 410px
+}
+
+.drawer {
+    position: absolute;
+    box-sizing: border-box;
+    width:300px;
+    height:150px;
+    border:3px solid green;
+    background-color:blue;
+    z-index:0;
+    border-radius: 20px;
+}
+
+.magnifying-glass {
+    position:absolute;
+    top:0;
+    left:0;
+    width: 100px;
+    height: 100px;
+    background-color: rgba(255, 153, 255, 0.35);
+    border-radius: 50%;
+    border: 10px inset #800080;
+    box-sizing: border-box;
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.8);
+    z-index: 10;
+}
+
+.magnifying-glass::after {
+    content: "";
+    position:absolute;
+    top:70px;
+    left:69px;
+    width:12px;
+    height:55px;
+    background-color:#800080;
+    border-radius:6px;
+    transform:rotate(-45deg);
+    transform-origin: top center;
+}
+
+.object {
+    position:absolute;
+    width:80px;
+    height:80px;
+    background-image: url(star.png);
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+
+#su {
+    top:100px;
+    left:40px
+}
+
+#luxray {
+    bottom:80px;
+    right:200px
+}
+
+#precure {
+    bottom: 50px;
+    left: 30px;
+}
+
+#music {
+    top:20px;
+    right:10px;
+}
+
+#jazz {
+    top:140px;
+    right:140px;
+}
+
+#threeds {
+    top: 50px;
+    left:200px;
+}
