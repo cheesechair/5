@@ -7,6 +7,8 @@ body {
     height:100vh;
     width:100v;
     overflow:hidden;
+    image-rendering: pixelated;
+    color:white;
 }
 
 .desk {
@@ -30,10 +32,13 @@ body {
     box-sizing: border-box;
     width:300px;
     height:150px;
-    border:3px solid green;
-    background-color:blue;
+    border:3px solid #800080;
+    background-image:url(inside-drawer.png);
     z-index:0;
     border-radius: 20px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #magnifying-glass {
@@ -82,32 +87,38 @@ body {
 
 #su {
     top:100px;
-    left:40px
+    left:40px;
+    background-image: url(star.png);
 }
 
 #luxray {
     top:180px;
-    left:400px
+    left:400px;
+    background-image: url(pokemon.png);
 }
 
 #precure {
     top: 250px;
     left: 30px;
+    background-image: url(dress\ up\ key.png);
 }
 
 #music {
     top:20px;
     left:590px;
+    background-image: url(reed.png);
 }
 
 #jazz {
     top:140px;
     left:560;
+    background-image: url(sax.png);
 }
 
 #threeds {
     top: 50px;
     left:200px;
+    background-image: url(3ds-icon.png);
 }
 
 #luxray-drawer {
@@ -222,4 +233,12 @@ body {
 .stage.open-threeds {
     transform: translateX(100px);
     transition: transform 0.6s 0.4s;
+}
+
+#peridot {
+    border-width: 5px 5px 20px 5px;
+    border-color: white;
+    border-style:solid;
+    transform: rotate(7deg);
+    box-shadow: 0 10px 20px rgba(77, 0, 77, 0.6);
 }
